@@ -1,0 +1,22 @@
+{
+  "name": "pydantic-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review Pydantic code in pure v2 idioms \u2014 no v1/v2 mixing, no deprecated validators or Config classes.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pydantic-consistency",
+      "description": "Write and review Pydantic code in pure v2 idioms \u2014 no v1/v2 mixing, no deprecated validators or Config classes.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
